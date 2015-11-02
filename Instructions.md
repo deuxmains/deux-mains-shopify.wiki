@@ -1,6 +1,14 @@
 The following are instructions on how to edit & manage the 2015 Deux Mains website.
 
-### Team Members
+## Metafields
+
+**If you can’t find how to edit an image, try clicking the … up top and going to Metafields App**. This app uses [Metafields2][metafields] in some instances where Shopify won’t let you upload an image, etc.
+
+#### Files
+
+To add files for Metafields, go to **Settings > Files**. Then just copy + paste the URL from there into [Metafields2][metafields].
+
+## Team Members
 
 The team members are set up as blog posts. This allows for automatic addition / removal in the “Artisans” list and so 1 can randomly appear on products.
 
