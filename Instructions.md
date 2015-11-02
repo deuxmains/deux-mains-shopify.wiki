@@ -6,7 +6,7 @@ The following are instructions on how to edit & manage the 2015 Deux Mains websi
 
 #### Files
 
-To add files for Metafields, go to **Settings > Files**. Then just copy + paste the URL from there into [Metafields2][metafields].
+To add images for Metafields, go to **Settings > Files**. Then just copy + paste the URL from there into [Metafields2][metafields].
 
 ## Team Members
 
