@@ -39,3 +39,15 @@ Edit the top section [here](http://meta2.sinelabs.com/app/collections/values?id=
 ## Collections
 
 Collections only allow you to use an image up top. To edit that, edit the **featured image** to the right of the collection you’re editing.
+
+## Products
+
+#### Product Color Circles
+
+You can edit the colored circles under a product by clicking [Metafields2 App - Products](http://meta2.sinelabs.com/app/products/) up top. This should be *HEX color codes*, separated by a comma. You can get these from Photoshop, or by using an app like [ColorSnapper](https://itunes.apple.com/us/app/colorsnapper-2/id969418666?).
+
+You can also just erase these if you don’t want them to appear.
+
+#### Artisan
+
+You can’t edit which artisan appears on a product. The same artisan appears on every product, and the artisan changes automatically every day. Or, at least it _theoretically_ changes every day; Shopify may do some caching and you might see one stick around for 2 days, etc.
