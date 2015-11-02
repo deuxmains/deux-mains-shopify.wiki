@@ -31,3 +31,11 @@ Click on that team member’s article under **Blog Posts**.
 #### Sorting
 
 The team members are sorted according to **publish date**, newest first. So to make a team member appear first, set their publish date to a more recent date than the others. To set this, click **Set a specific publish date** on their article in the top-right corner.
+
+## Home Page
+
+Edit the top section [here](http://meta2.sinelabs.com/app/collections/values?id=28040852&shop=deux-mains.myshopify.com).
+
+## Collections
+
+Collections only allow you to use an image up top. To edit that, edit the **featured image** to the right of the collection you’re editing.
