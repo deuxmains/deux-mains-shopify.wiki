@@ -36,6 +36,8 @@ The team members are sorted according to **publish date**, newest first. So to m
 
 Edit the top section [here](http://meta2.sinelabs.com/app/collections/values?id=28040852&shop=deux-mains.myshopify.com).
 
+You can edit the products that appear on this page in the **Frontpage** collection.
+
 ## Collections
 
 Collections only allow you to use an image up top. To edit that, edit the **featured image** to the right of the collection you’re editing.
